@@ -43,4 +43,4 @@ real-time/near-real-time processing to reduce latency in churn risk identificati
 Tableau Prep, Tableau Desktop
 
 ## Files
-- `Assessment_1_MBI.pdf` — full project report
+- `Assessment 1- MBI.pdf` — full project report
