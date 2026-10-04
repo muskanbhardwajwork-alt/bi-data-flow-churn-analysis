@@ -1,8 +1,8 @@
 
-# Business Intelligence Data Flow Project — Customer Churn Analysis
+# Business Intelligence Data Flow Project - Customer Churn Analysis
 
 ## Overview
-Designed and built an end-to-end ETL data pipeline in Tableau Prep to solve a customer churn 
+Designed and built an end to end ETL data pipeline in Tableau Prep to solve a customer churn 
 problem for a subscription-based digital streaming platform. The organisation had subscription 
 and viewing behaviour data siloed in separate systems, preventing any analysis of how engagement 
 patterns relate to churn.
@@ -17,7 +17,7 @@ instead of reactive reporting.
 dates, cost, region, device type) and viewing behaviour data (watch time, frequency, content type, genre)
 - **Data preparation:** standardised field names, grouped inconsistent categorical values (e.g. region 
 naming), removed redundant fields
-- **Integration:** joined both datasets on Customer ID — the critical step linking engagement behaviour 
+- **Integration:** joined both datasets on Customer ID - the critical step linking engagement behaviour 
 to subscription outcomes
 - **Calculated fields engineered (5):** Subscription Duration, Customer Status (Retained/Churned), 
 Engagement Level (High/Medium/Low), Average Watch Time per Session, Content Category
@@ -33,7 +33,7 @@ Automated ETL pipelines, standardised data schemas, centralised data warehouse i
 real-time/near-real-time processing to reduce latency in churn risk identification.
 
 ## Resulting Retention Strategy (5 pillars)
-1. **Early churn detection** — using Engagement Level, Subscription Duration, Watch Time patterns
+1. **Early churn detection** - using Engagement Level, Subscription Duration, Watch Time patterns
 2. **Behaviour-based segmentation** — High/Medium/Low engagement groups with tailored interventions
 3. **Content optimisation** — identifying which content types drive retention
 4. **Regional and pricing strategy** — targeting high-churn regions and price-sensitive segments
